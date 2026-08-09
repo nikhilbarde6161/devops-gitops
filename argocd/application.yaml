@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/YOUR_USERNAME/devops-gitops.git
+    repoURL: https://github.com/nikhilbarde6161/devops-gitops.git
     targetRevision: main
     path: manifests
 
